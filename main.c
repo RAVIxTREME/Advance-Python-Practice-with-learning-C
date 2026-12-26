@@ -1,8 +1,12 @@
 #include <stdio.h>
 
 int main(){
+<<<<<<< Updated upstream
 
 	
+=======
+// heloooS
+>>>>>>> Stashed changes
     // printf("hello");
     // int a = 92,b =23;
     // printf("%d\n",a-b);
