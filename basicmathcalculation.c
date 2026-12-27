@@ -10,7 +10,7 @@ int main()
 	// printf("enter a radius of circle : ");
 	// scanf("%f",&radius);
 	// areaOfCircle = 2*pi*radius;
-	// printf("Area of circle = %f", areaOfCircle);
+	// printf("Area of circle = %.2f", areaOfCircle);
 
     // float radius,area;
 	// float pi=3.14;

@@ -1,12 +1,8 @@
 #include <stdio.h>
 
 int main(){
-<<<<<<< Updated upstream
 
-	
-=======
-// heloooS
->>>>>>> Stashed changes
+
     // printf("hello");
     // int a = 92,b =23;
     // printf("%d\n",a-b);
@@ -32,5 +28,22 @@ int main(){
 	// scanf("%d %d",&a,&b);
 	// sum=a+b;
 	// printf("this is your number%d",sum);
+	// int age;
+	// printf("enter a age : ");
+
+	// scanf("%d",&age);
+	// printf("age is = %d",age);
+
+
+	// int side,ars;
+
+	// printf("Enter a side of square : ");
+	// scanf("%d",&side);
+	// // ars = ;
+	// ars = (float)side*side;
+	// // float ars = (float) side*side;
+	// // ars = (float)ars;
+	// printf("%.2f\n",ars);
+
     return 0;
 }
