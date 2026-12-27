@@ -45,5 +45,20 @@ int main(){
 	// // ars = (float)ars;
 	// printf("%.2f\n",ars);
 
+	// printf("%d", !(7!=7));
+	// float num;
+	// printf("enter a num : ");
+	// scanf("%f",&num);
+	// float x = (int)num %2==0;
+	// printf("%.2f",x);
+	// printf("%.2f", ?);
+
+	// int num;
+	
+	// printf("enter a num : ");
+	// scanf("%d",&num);
+	// printf("number is even : %d True \n", num %2==0);
+	// printf("number is odd : %d False\n", num %2!=0 );
+
     return 0;
 }

@@ -44,7 +44,8 @@ int main()
 	// printf("area of triangle=%2f",area);
 	
 
-  
+	int a = 1.999999;
+	printf("%d",a);
 
 	return 0;
 }
