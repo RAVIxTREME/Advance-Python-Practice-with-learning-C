@@ -60,5 +60,8 @@ int main(){
 	// printf("number is even : %d True \n", num %2==0);
 	// printf("number is odd : %d False\n", num %2!=0 );
 
+
+	
+	
     return 0;
 }
